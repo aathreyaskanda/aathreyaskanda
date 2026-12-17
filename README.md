@@ -9,7 +9,7 @@ I care about the full path: clean data, reliable APIs, sensible interfaces, and 
 <a href="mailto:aathreya.skanda@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-FBE7C6?style=flat-square&logo=gmail&logoColor=7A5C3E" /></a>
 <a href="https://www.linkedin.com/in/skanda-aathreya/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-CDE8F6?style=flat-square&logo=linkedin&logoColor=3D6680" /></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="22" /> Selected projects
+## Projects
 
 <table>
 <tr>
@@ -66,7 +66,7 @@ Rather than presenting a model as a final black box, the project emphasizes the 
 </tr>
 </table>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="22" /> Let’s connect
+## Let’s connect
 
 I'm open to software engineering opportunities, thoughtful collaboration, and projects where engineering and AI overlap.
 
