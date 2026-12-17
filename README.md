@@ -13,7 +13,7 @@ I care about the full path: clean data, reliable APIs, sensible interfaces, and 
 
 <table>
 <tr>
-<td width="50%">
+<td width="90%">
 
 ### [LegalAid — Hybrid RAG](https://github.com/aathreyaskanda/legal-aid-hybrid-rag)
 
@@ -22,7 +22,9 @@ A legal document assistant that helps users find relevant information and receiv
 <a href="https://github.com/aathreyaskanda/legal-aid-hybrid-rag"><img alt="Python" src="https://img.shields.io/badge/Python-CDE8F6?style=flat-square&logo=python&logoColor=3D6680" /></a> <img alt="RAG" src="https://img.shields.io/badge/RAG-E7D6F6?style=flat-square&logoColor=66507A" /> <img alt="FAISS" src="https://img.shields.io/badge/FAISS-D8EFD3?style=flat-square&logoColor=567050" /> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FCE1E4?style=flat-square&logo=streamlit&logoColor=8A5A62" />
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="90%">
 
 ### [Turbofan RUL Forecasting](https://github.com/aathreyaskanda/turbofan-engine-degradation-forecasting)
 
@@ -33,7 +35,7 @@ An end-to-end predictive maintenance project for estimating the remaining useful
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="90%">
 
 ### [XRL Studio](https://github.com/aathreyaskanda/xrl-studio)
 
@@ -44,7 +46,7 @@ An experimental workspace for designing explainable reinforcement-learning demon
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="90%">
 
 ### [Air Quality Index Predictor](https://github.com/aathreyaskanda/air-quality-index-ml)
 
