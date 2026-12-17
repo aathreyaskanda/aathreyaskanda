@@ -1,4 +1,4 @@
-# Hi, I'm Skanda <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="28" />
+# Hi, I'm Skanda Aathreya
 
 I'm a software engineer and Computer Science undergraduate who enjoys building systems that are useful, understandable, and thoughtfully designed.
 
@@ -35,15 +35,6 @@ An end-to-end predictive maintenance project for estimating the remaining useful
 <tr>
 <td width="50%">
 
-### [XRL Reward Hacking Detection](https://github.com/aathreyaskanda/xrl-reward-hacking-detection)
-
-A Gridworld research interface for studying when a reinforcement-learning agent finds a shortcut instead of learning the intended behavior. Q-values, policies, discrepancies, and heatmaps help make unusual agent behavior visible.
-
-<a href="https://github.com/aathreyaskanda/xrl-reward-hacking-detection"><img alt="Python" src="https://img.shields.io/badge/Python-CDE8F6?style=flat-square&logo=python&logoColor=3D6680" /></a> <img alt="Reinforcement Learning" src="https://img.shields.io/badge/Reinforcement_Learning-E7D6F6?style=flat-square&logoColor=66507A" /> <img alt="Q-Learning" src="https://img.shields.io/badge/Q--Learning-D8EFD3?style=flat-square&logoColor=567050" /> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FCE1E4?style=flat-square&logo=streamlit&logoColor=8A5A62" />
-
-</td>
-<td width="50%">
-
 ### [XRL Studio](https://github.com/aathreyaskanda/xrl-studio)
 
 An experimental workspace for designing explainable reinforcement-learning demonstrations. It brings configurable environments and visual analysis together so experiments can be explored rather than treated as hidden model output.
@@ -62,16 +53,7 @@ A machine-learning project for predicting air quality conditions from environmen
 <a href="https://github.com/aathreyaskanda/air-quality-index-ml"><img alt="Python" src="https://img.shields.io/badge/Python-CDE8F6?style=flat-square&logo=python&logoColor=3D6680" /></a> <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-E7D6F6?style=flat-square&logoColor=66507A" /> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-FBE7C6?style=flat-square&logo=jupyter&logoColor=7A5C3E" />
 
 </td>
-<td width="50%">
 
-### [Connect4 on Azure](https://github.com/aathreyaskanda/connect4-azure)
-
-A browser-based Connect Four game that brings classic game logic into a deployed web experience, with a focus on state handling and a lightweight cloud-hosted interface.
-
-<a href="https://github.com/aathreyaskanda/connect4-azure"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-FBE7C6?style=flat-square&logo=javascript&logoColor=7A5C3E" /></a> <img alt="Azure" src="https://img.shields.io/badge/Azure-CDE8F6?style=flat-square&logo=microsoftazure&logoColor=3D6680" /> <img alt="Web Apps" src="https://img.shields.io/badge/Web_Apps-D8EFD3?style=flat-square&logoColor=567050" />
-
-</td>
-</tr>
 </table>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="22" /> Let’s connect
